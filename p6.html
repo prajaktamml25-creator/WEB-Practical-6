@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Seminar Registration</title>
+
+<style>
+
+body{
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg,#667eea,#764ba2);
+margin:0;
+padding:0;
+}
+
+.container{
+width:650px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1{
+text-align:center;
+color:#444;
+margin-bottom:20px;
+}
+
+fieldset{
+border:2px solid #764ba2;
+border-radius:10px;
+margin-bottom:18px;
+padding:15px;
+}
+
+legend{
+font-weight:bold;
+font-size:18px;
+color:#764ba2;
+padding:5px 10px;
+}
+
+label{
+font-weight:500;
+}
+
+input, select, textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:12px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+.radio-group input,
+.checkbox-group input{
+width:auto;
+margin-right:6px;
+}
+
+.btn{
+width:100%;
+padding:12px;
+background:linear-gradient(to right,#667eea,#764ba2);
+color:white;
+border:none;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:linear-gradient(to right,#5a6bea,#6b3fa8);
+}
+
+.footer{
+text-align:center;
+margin-top:10px;
+font-size:13px;
+color:#777;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎓 Seminar Registration Form</h1>
+
+<form>
+
+<fieldset>
+<legend>Personal Details</legend>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="example@gmail.com">
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter phone number">
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>City</label>
+<input type="text" placeholder="Enter your city">
+
+</fieldset>
+
+<fieldset>
+<legend>Gender</legend>
+
+<label><input type="radio" name="gender"> Male</label><br>
+<label><input type="radio" name="gender"> Female</label><br>
+<label><input type="radio" name="gender"> Other</label>
+
+</fieldset>
+
+<fieldset>
+<legend>Education Details</legend>
+
+<label>College Name</label>
+<input type="text" placeholder="Enter college name">
+
+<label>Course</label>
+<input type="text" placeholder="Enter your course">
+
+<label>Year</label>
+<select>
+<option>Select Year</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>Final Year</option>
+</select>
+
+</fieldset>
+
+<fieldset>
+<legend>Seminar Topics</legend>
+
+<label><input type="checkbox"> Artificial Intelligence</label><br>
+<label><input type="checkbox"> Machine Learning</label><br>
+<label><input type="checkbox"> Web Development</label><br>
+<label><input type="checkbox"> Cyber Security</label>
+
+</fieldset>
+
+<fieldset>
+<legend>Select Seminar Date</legend>
+
+<select>
+<option>Select Date</option>
+<option>15 April 2026</option>
+<option>16 April 2026</option>
+<option>17 April 2026</option>
+</select>
+
+</fieldset>
+
+<fieldset>
+<legend>Additional Message</legend>
+
+<textarea rows="3" placeholder="Write your message here"></textarea>
+
+</fieldset>
+
+<button class="btn">Register Now</button>
+
+<div class="footer">
+© 2026 Seminar Event | All Rights Reserved
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
